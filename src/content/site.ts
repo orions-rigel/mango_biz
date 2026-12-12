@@ -4,7 +4,7 @@
  */
 
 export const site = {
-  name: "Sunrise Mango Estates",
+  name: "SRS Mango Estates",
   /** Full public URL without a trailing slash, e.g. https://user.github.io/browser — set by the deploy workflow. */
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000").replace(/\/$/, ""),
   wordmark: { title: "Sunrise", subtitle: "Mango Estates" },
